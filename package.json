@@ -1,0 +1,19 @@
+{
+  "name": "aztec-bun-test",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@aztec/aztec.js": "^1.2.1",
+    "@defi-wonderland/aztec-standards": "^1.2.1"
+  }
+}
